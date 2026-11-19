@@ -1,0 +1,68 @@
+/* 1. додайте клас до h1 і зробіть весь текст для класу заголовними літерами (text-transform: uppercase) */
+.heading {
+    text-transform: uppercase;
+    color: green;
+}
+
+/* 2. придумайте назву класу для списку цілей і встановіть колір шрифту червоним у шістнадцятковому форматі */
+.list {
+    color: #f00;
+}
+
+/* 3. пунктам списку цілей за класом дайте колір заднього фону yellow і нахилений шрифт (font-style: italic) */
+.list__item {
+    background-color: yellow;
+    font-style: italic;
+}
+
+/* 4. для усіх впорядкованих списків задайте рамку 1px solid red */
+ol {
+    border: 1px solid red;
+}
+
+/* 5. задайте id (ідентифікатор) для заголовку першого рівня і встановіть на нього колір шрифта green */
+#heading {
+    color: green;
+}
+
+/* 6. для всіх посилань на PDF-документи втсановити стиль: колір зелений і font-style: italic */
+a[href$=".pdf"],
+a[href*="pdf"] {
+    color: green;
+    font-style: italic;
+}
+
+/* 7. для всіх посилань втсановити колір шрифта violet та заберыть підкреслення (text-decoration: none) */
+a {
+    color: violet;
+    text-decoration: none;
+}
+
+/* 8. Встановіть всі заголовні літери (text-transform: uppercase) для усіх вкладених списків другого рівня */
+ul ul,
+ol ol {
+    text-transform: uppercase;
+}
+
+/* 9. для всіх посилань що знаходяться всередині абзаців встановити колір шрифта magenta і задній фон кольору mistyrose */
+p a {
+    color: magenta;
+    background-color: mistyrose;
+}
+
+/* 10. створити клас bold який буде будь-який текст перетворювати на жирний і застосувати його до двох останніх пунктів цілей */
+.bold {
+    font-weight: bold;
+}
+
+/* 11. для всіх тегів li з класом bold встановити всі заголовні літери */
+li.bold {
+    text-transform: uppercase;
+}
+
+/* 12. другий довгий абзац і передостанній "Написати нам листа" вирівняйте по правому краю, додайте синю рамку навколо та встановити розмір шрифта 20px */
+.right-box {
+    text-align: right;
+    border: 1px solid blue;
+    font-size: 20px;
+}
